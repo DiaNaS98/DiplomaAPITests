@@ -12,6 +12,4 @@ import java.util.List;
 public class OrderModel {
     private List<String> ingredients;
 
-    public OrderModel() {
-    }
 }
